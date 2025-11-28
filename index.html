@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal de Redações - Encerramento do Ano Letivo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Portal de Redações</h1>
+        <p>Encerramento do Ano Letivo - Compartilhe suas melhores produções</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#redacoes">Redações</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="redacoes">
+            <h2>Redações Publicadas</h2>
+            <div class="redacoes-grid" id="redacoes-container">
+                <!-- As redações serão inseridas aqui via JavaScript -->
+            </div>
+    </main>
+
+    <!-- Modal para visualização da imagem em tamanho grande -->
+    <div id="modal-imagem" class="modal">
+        <div class="modal-content modal-imagem">
+            <span class="fechar-modal" onclick="fecharModalImagem()">&times;</span>
+            <h3 id="modal-titulo-imagem"></h3>
+            <p class="modal-autor" id="modal-autor-imagem"></p>
+            <div class="imagem-container">
+                <img id="modal-imagem-grande" src="" alt="Redação em tamanho grande">
+            </div>
+            <div class="modal-botoes">
+                <button class="btn" onclick="fecharModalImagem()">Fechar</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>Portal de Redações - Encerramento do Ano Letivo</p>
+        <p>&copy; 2025 - Todos os direitos reservados</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
